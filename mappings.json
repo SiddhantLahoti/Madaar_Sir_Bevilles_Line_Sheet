@@ -1,0 +1,32 @@
+{
+  "shape": {
+    "RND": "ROUND BRILLIANT",
+    "OVL": "OVAL",
+    "PER": "PEAR"
+  },
+  "stone": {},
+  "category": {
+    "EARRING": "Earring",
+    "RING": "Ring",
+    "BRACELET": "Bracelet_Anklet",
+    "PENDANT": "Pendant",
+    "BANGLE": "Bangle"
+  },
+  "metal": [
+    {
+      "Column H": "9",
+      "Column I": "W",
+      "Target Option": "9 K WHITE"
+    },
+    {
+      "Column H": "9",
+      "Column I": "Y",
+      "Target Option": "9 K YEllOW"
+    },
+    {
+      "Column H": "9",
+      "Column I": "WP",
+      "Target Option": "9 K WHITE"
+    }
+  ]
+}
